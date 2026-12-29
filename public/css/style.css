@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f6f5; color: #17302b; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 5%; background: #0f5c4d; }
+header a { color: #fff; text-decoration: none; }
+.logo { font-size: 1.4rem; font-weight: 700; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+main { max-width: 1000px; margin: auto; padding: 20px; }
+a { color: #0f5c4d; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; }
+.filters select { flex: 1 1 200px; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #b7c7c2; border-radius: 6px; font: inherit; }
+button { padding: 10px 18px; border: 0; border-radius: 6px; background: #f2b134; color: #17302b; font: inherit; font-weight: 600; cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-bottom: 20px; }
+.card { display: flex; flex-direction: column; gap: 8px; padding: 16px; background: #fff; border: 1px solid #d5e0dd; border-radius: 8px; text-decoration: none; color: inherit; overflow-wrap: anywhere; }
+.price { font-size: 1.2rem; font-weight: 700; color: #0f5c4d; }
+.box { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; max-width: 420px; padding: 20px; background: #fff; border-radius: 8px; overflow-wrap: anywhere; }
+.box label { width: 100%; }
+.wide { max-width: 700px; }
+.desc { white-space: pre-line; }
+.notice { padding: 10px; background: #d8f0e3; }
+.errors { padding: 10px 30px; background: #fde3e3; }
